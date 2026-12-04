@@ -47,7 +47,7 @@
 | 1.4 | Vragenlijst voor opdrachtgever opstellen op basis van PROJECT.md §7 (geprioriteerd: blokkerend / belangrijk / later) | N | |
 | 1.5 | Antwoorden verwerken in PROJECT.md: aannames → bevestigd of verworpen | N | ⏳ → 1.4 |
 | 1.6 | Inventarisatie beschikbare content en beeldmateriaal (foto's, 360°, apparatuurgegevens, leerlingwerk) | N | ⏳ → 1.4 |
-| 1.7 | `docs/decisions.md` aanmaken als beslissingslogboek | N | |
+| 1.7 | `docs/decisions.md` aanmaken als beslissingslogboek | N | ✅ |
 
 **Openstaande beslissingen:** Contactpersoon en planning; beschikbaarheid huisstijl; of 360°-foto's gemaakt kunnen worden; hosting en beheer.
 
@@ -73,9 +73,9 @@
 | 2.2 | Interviewgids en/of enquête opstellen (aparte versies leerling/docent) | N |
 | 2.3 | Onderzoek uitvoeren (door jou, op school) | N ⏳ |
 | 2.4 | Resultaten analyseren en clusteren in behoeften, drempels en motivaties | N |
-| 2.5 | 2–4 proto-persona's / gebruikersprofielen (o.a. onderbouwleerling, bovenbouwleerling, docent) | N |
-| 2.6 | Kerntaken (top tasks) per doelgroep formuleren en prioriteren | N |
-| 2.7 | Functionaliteiten F1–F9 herwaarderen: doen / later / niet, met onderbouwing | N |
+| 2.5 | 2–4 proto-persona's / gebruikersprofielen (o.a. onderbouwleerling, bovenbouwleerling, docent) | N · voorlopig in ux.md |
+| 2.6 | Kerntaken (top tasks) per doelgroep formuleren en prioriteren | N · voorlopig in ux.md |
+| 2.7 | Functionaliteiten F1–F9 herwaarderen: doen / later / niet, met onderbouwing | N · voorlopig in ux.md |
 | 2.8 | Observatie in het fysieke TechLAB: hoe oriënteren nieuwe bezoekers zich nu? | O |
 | 2.9 | Korte analyse van vergelijkbare portalen/virtuele tours (inspiratie en valkuilen) | O |
 
@@ -100,10 +100,10 @@
 
 | # | Taak | Type |
 |---|---|---|
-| 3.1 | Contentmodel: welke inhoudstypen (ruimte, apparaat, toepassing, project, programma) en hun velden | N |
-| 3.2 | Sitemap / structuuroverzicht | N |
-| 3.3 | Primaire navigatievorm kiezen (ruimtes, activiteiten "ik wil…", vakken, of combinatie) — voorstel + onderbouwing | N |
-| 3.4 | User flows voor de 3–5 belangrijkste kerntaken | N |
+| 3.1 | Contentmodel: welke inhoudstypen (ruimte, apparaat, toepassing, project, programma) en hun velden | N · voorlopig in ux.md |
+| 3.2 | Sitemap / structuuroverzicht | N · voorlopig in ux.md |
+| 3.3 | Primaire navigatievorm kiezen (ruimtes, activiteiten "ik wil…", vakken, of combinatie) — voorstel + onderbouwing | N · voorlopig in ux.md |
+| 3.4 | User flows voor de 3–5 belangrijkste kerntaken | N · voorlopig in ux.md |
 | 3.5 | Low-fi wireframes in HTML (grijs, zonder stijl) voor de kernpagina's | N |
 | 3.6 | Toegankelijke tegenhanger voor 360°/hotspots vastleggen in de IA (zelfde informatie zonder 360°) | N |
 | 3.7 | Card sorting of tree test met enkele leerlingen | O |
@@ -375,3 +375,4 @@
 | Datum | Update |
 |---|---|
 | 2026-12-04 | Roadmap opgesteld; 1.1–1.3 afgerond. Eerstvolgende taak: 1.4. |
+| 2026-12-04 | UX-voorstel (behoeften, scenario's, IA, sitemap) voorlopig goedgekeurd → [ux.md](ux.md), besluiten B2–B8 in [decisions.md](decisions.md). Validatie via 2.1–2.3. 1.7 afgerond. |
