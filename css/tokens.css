@@ -1,0 +1,40 @@
+/*
+  Design tokens — enige bron voor kleur, typografie, ruimte en beweging.
+  Gebruikt door de site én door experimenten.
+
+  PLACEHOLDERS: alle waarden zijn tijdelijk en neutraal.
+  Definitieve waarden volgen in de ontwerpfase (zie PROJECT.md §6 en §8.4).
+*/
+
+:root {
+  /* Kleur — functies, geen merkkleuren */
+  --color-bg: #ffffff;
+  --color-text: #1a1a1a;
+  --color-text-muted: #595959;
+  --color-accent: #0a58ca;
+  --color-focus: #0a58ca;
+
+  /* Typografie */
+  --font-body: system-ui, sans-serif;
+  --font-heading: system-ui, sans-serif;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 2rem;
+  --line-height-body: 1.5;
+  --line-height-heading: 1.2;
+
+  /* Ruimte */
+  --space-xs: 0.25rem;
+  --space-s: 0.5rem;
+  --space-m: 1rem;
+  --space-l: 2rem;
+  --space-xl: 4rem;
+
+  /* Vorm */
+  --radius-s: 4px;
+
+  /* Beweging */
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --easing-standard: ease-out;
+}

@@ -1,0 +1,90 @@
+/*
+  Basisopmaak. Gebruikt uitsluitend waarden uit tokens.css.
+*/
+
+/* Reset (minimaal) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+  line-height: var(--line-height-heading);
+}
+
+/* Layout */
+.site-header,
+main,
+.site-footer {
+  padding: var(--space-m) var(--space-l);
+}
+
+.site-footer {
+  color: var(--color-text-muted);
+}
+
+/* Toegankelijkheid */
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: var(--space-m);
+  top: calc(-1 * var(--space-xl));
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-bg);
+  color: var(--color-accent);
+  border-radius: var(--radius-s);
+  transition: top var(--duration-fast) var(--easing-standard);
+}
+
+.skip-link:focus {
+  top: var(--space-m);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* TIJDELIJK: controle van de technische basis (zie index.html) */
+.status {
+  font-weight: 700;
+}
+
+.status--css {
+  font-size: 0;
+}
+
+.status--css::after {
+  content: "geladen";
+  font-size: var(--font-size-base);
+  color: var(--color-accent);
+}
