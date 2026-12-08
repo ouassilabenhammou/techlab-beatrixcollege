@@ -1,0 +1,128 @@
+:root {
+  /* Kleuren - merk */
+  --oranje-base: #ec671b;
+  --groen-base: #5ab031;
+
+  /* Kleuren - oranje */
+  --oranje-shade-15: #c95817;
+  --oranje-shade-30: #a54813;
+
+  /* Kleuren - blauw */
+  --blauw-shade-50: #071623;
+  --blauw-shade-20: #0a2238;
+  --blauw-base: #0d2b46;
+  --blauw-tint-10: #254059;
+  --blauw-tint-20: #3d556b;
+  --blauw-tint-30: #566b7e;
+  --blauw-tint-60: #9eaab5;
+
+  /* Kleuren - neutraal */
+  --neutraal-shade-20: #cccccc;
+  --neutraal-shade-10: #e5e5e5;
+  --neutraal-shade-5: #f2f2f2;
+  --neutraal-footer: #f5f7fa;
+  --neutraal-base: #ffffff;
+
+  /* Kleuren - functioneel: tekst */
+  --tekst-primair: var(--blauw-base);
+  --tekst-secundair: var(--blauw-tint-20);
+  --tekst-disabled: var(--blauw-tint-30);
+  --tekst-op-donker: var(--neutraal-base);
+  --tekst-op-oranje: var(--neutraal-base);
+  --tekst-navigatie: var(--neutraal-base);
+  --tekst-navigatie-actief: var(--neutraal-base);
+  --tekst-footer-kop: #5b6573;
+  --tekst-footer-link: var(--blauw-base);
+
+  /* Kleuren - functioneel: achtergrond */
+  --achtergrond-pagina: var(--neutraal-base);
+  --achtergrond-header: var(--groen-base);
+  --achtergrond-footer: var(--neutraal-footer);
+  --achtergrond-navigatie-actief: rgb(15 47 77 / 0.28);
+
+  /* Kleuren - functioneel: knop (wit) */
+  --knop-default: var(--neutraal-base);
+  --knop-hover: var(--neutraal-shade-5);
+  --knop-pressed: var(--neutraal-shade-10);
+  --knop-disabled: var(--neutraal-shade-20);
+
+  /* Kleuren - functioneel: knop (oranje) */
+  --knop-oranje-default: var(--oranje-base);
+  --knop-oranje-hover: var(--oranje-shade-15);
+  --knop-oranje-pressed: var(--oranje-shade-30);
+  --knop-oranje-disabled: var(--neutraal-shade-20);
+
+  /* Kleuren - functioneel: filter */
+  --filter-actief-default: var(--blauw-base);
+  --filter-actief-hover: var(--blauw-tint-10);
+  --filter-actief-pressed: var(--blauw-tint-20);
+  --filter-actief-disabled: var(--blauw-tint-60);
+
+  /* Kleuren - functioneel: rand */
+  --rand-standaard: var(--neutraal-shade-20);
+  --rand-focus: var(--blauw-base);
+
+  /* Typografie */
+  --font-family-inter: "Inter", sans-serif;
+  --font-family-nunito-sans: "Nunito Sans", sans-serif;
+
+  /* Typografie - koppen: desktop ≥ 1280px */
+  --heading-1-font: 800 48px/58px var(--font-family-nunito-sans);
+  --heading-2-font: 800 36px/44px var(--font-family-nunito-sans);
+  --heading-3-font: 700 28px/36px var(--font-family-nunito-sans);
+  --heading-4-font: 600 24px/32px var(--font-family-nunito-sans);
+  --heading-5-font: 600 20px/28px var(--font-family-nunito-sans);
+  --heading-6-font: 600 18px/24px var(--font-family-nunito-sans);
+
+  /* Typografie - lopende tekst: alle schermen */
+  --body-large-font: 400 18px/28px var(--font-family-inter);
+  --body-default-font: 400 16px/24px var(--font-family-inter);
+  --body-small-font: 400 14px/20px var(--font-family-inter);
+  --body-caption-font: 400 12px/18px var(--font-family-inter);
+
+  /* Typografie - functioneel: alle schermen*/
+  --functioneel-knop-font: 500 16px/24px var(--font-family-inter);
+  --functioneel-filter-font: 500 14px/20px var(--font-family-inter);
+  --functioneel-navigatie-font: 500 16px/24px var(--font-family-inter);
+  --functioneel-navigatie-actief-font: 700 16px/24px var(--font-family-inter);
+  --functioneel-footer-font: 500 14px/20px var(--font-family-inter);
+  --functioneel-footer-actief-font: 700 14px/20px var(--font-family-inter);
+
+  /* Spacing */
+  --spacing-4: 4px;
+  --spacing-8: 8px;
+  --spacing-12: 12px;
+  --spacing-16: 16px;
+  --spacing-24: 24px;
+  --spacing-32: 32px;
+  --spacing-48: 48px;
+  --spacing-64: 64px;
+  --spacing-96: 96px;
+
+  /* Radius */
+  --radius-0: 0px;
+  --radius-8: 8px; /* knoppen, filters, links*/
+  --radius-12: 12px; /* focusring rond knoppen */
+  --radius-16: 16px; /* header, footer, hero-afbeelding en galerij-afbeeldingen*/
+
+  /* Randdikte */
+  --border-0: 0px;
+  --border-1: 1px;
+  --border-2: 2px;
+
+  /* Schermgroottes */
+  --container-max-width: 1440px;
+  --grid-kolommen: 12;
+  --grid-marge: 40px;
+  --grid-gutter: 24px;
+}
+
+/* Tablet 768-1279px */
+@media (max-width: 1279px) {
+  :root {
+    --heading-1-font: 800 40px/48px var(--font-family-nunito-sans);
+    --heading-2-font: 800 32px/40px var(--font-family-nunito-sans);
+    --heading-3-font: 700 26px/34px var(--font-family-nunito-sans);
+    --heading-4-font: 600 22px/30px var(--font-family-nunito-sans);
+  }
+}
