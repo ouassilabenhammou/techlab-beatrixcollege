@@ -38,7 +38,7 @@
 | Container | max-width: var(--container-max-width); margin-inline: auto; padding-inline: var(grid-marge); box-sizing: border-box; |
 | Grid      | display: grid; grid-template-columns: repeat(var(--grid-kolommen), 1fr; gap: var(--grid-gutter));                    |
 | Afstanden | --spacing-4 t/m --spacing-96                                                                                         |
-| Focus     | outline: var(--border-2) solid var(--rand-focus); outline-offset: 2px;                                               |
+| Focus     | outline: var(--border-2) solid var(--rand-focus); outline-offset: var(--border-2);                                   |
 
 ## Componenten
 
