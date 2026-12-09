@@ -40,23 +40,40 @@ body {
 
 .header__lijst {
   display: flex;
+  align-items: center;
   gap: var(--spacing-16);
+  /* Even hoog als de actieve link (44px), zodat de header op elke pagina even hoog is */
+  min-height: calc(var(--spacing-32) + var(--spacing-12));
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
+/* Grid: zet de tekst verticaal in het midden en houdt plek vrij voor de vette tekst (::after) */
 .header__link {
-  display: block;
+  display: grid;
+  align-content: center;
+  justify-items: center;
   padding: var(--spacing-4) var(--spacing-8);
+  /* Vult het verschil met de padding van de actieve link (--spacing-16) aan */
+  margin-inline: var(--spacing-8);
   border-radius: var(--radius-8);
   font: var(--functioneel-navigatie-font);
   color: var(--tekst-navigatie);
   text-decoration: none;
 }
 
-.header__link:hover,
-.header__link:active {
+/* Onzichtbare vette kopie van de tekst: de link is altijd zo breed als de vette versie */
+.header__link::after {
+  content: attr(data-tekst);
+  height: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font: var(--functioneel-navigatie-actief-font);
+}
+
+.header__link:not([aria-current="page"]):hover,
+.header__link:not([aria-current="page"]):active {
   text-decoration: underline;
   text-decoration-thickness: 0.13em;
   text-underline-offset: 0.4em;
@@ -67,6 +84,10 @@ body {
 }
 
 .header__link[aria-current] {
+  height: calc(var(--spacing-32) + var(--spacing-12));
+  padding: 0 var(--spacing-16);
+  margin-inline: 0;
+  box-sizing: border-box;
   font: var(--functioneel-navigatie-actief-font);
   color: var(--tekst-navigatie-actief);
   background-color: var(--achtergrond-navigatie-actief);
