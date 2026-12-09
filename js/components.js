@@ -1,5 +1,5 @@
-// Laadt gedeelde onderdelen (zoals de header) in op elke pagina.
-// Zet op de pagina een element met data-component="header" waar de header moet komen.
+// Laadt gedeelde onderdelen (header en footer) in op elke pagina.
+// Zet op de pagina een element met data-component="header" of "footer" waar het onderdeel moet komen.
 
 async function laadComponent(plek, naam) {
   const antwoord = await fetch(`/components/${naam}.html`);
@@ -12,15 +12,18 @@ async function laadComponent(plek, naam) {
 
 function markeerHuidigePagina() {
   const pad = window.location.pathname === "/" ? "/index.html" : window.location.pathname;
-  const links = document.querySelectorAll(".header__link");
+  const links = document.querySelectorAll(".header__link, .footer__link");
 
   links.forEach((link) => {
-    const linkPad = new URL(link.href).pathname;
+    const url = new URL(link.href);
+    if (url.origin !== window.location.origin) return; // Externe links overslaan
+
+    const linkPad = url.pathname;
     const map = linkPad.slice(0, linkPad.lastIndexOf("/") + 1);
 
     if (linkPad === pad) {
       link.setAttribute("aria-current", "page");
-    } else if (map !== "/" && pad.startsWith(map)) {
+    } else if (map !== "/" && pad.startsWith(map) && link.matches(".header__link")) {
       // Subpagina, bijvoorbeeld /ruimtes/studio.html hoort bij "Ruimtes".
       link.setAttribute("aria-current", "true");
     }

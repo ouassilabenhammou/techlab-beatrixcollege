@@ -98,3 +98,80 @@ body {
   outline: var(--border-2) solid var(--rand-focus);
   outline-offset: var(--border-2);
 }
+
+/* Footer: zelfde breedte, marges en radius als de header */
+.footer-container {
+  padding-inline: var(--grid-marge);
+  margin-block-start: var(--spacing-96);
+}
+
+/* 5 kolommen; de vijfde blijft voorlopig leeg */
+.footer {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: var(--grid-gutter);
+  align-items: start;
+  padding: var(--spacing-48) var(--spacing-32);
+  background-color: var(--achtergrond-footer);
+  border-radius: var(--radius-16);
+}
+
+.footer__logo {
+  display: block;
+  justify-self: start;
+  border-radius: var(--radius-8);
+}
+
+.footer__logo img {
+  display: block;
+  width: auto;
+  height: var(--spacing-32);
+}
+
+.footer__kop {
+  margin: 0 0 var(--spacing-16);
+  font: var(--heading-6-font);
+  color: var(--tekst-footer-kop);
+}
+
+.footer__lijst {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-8);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer__link {
+  display: block;
+  padding: var(--spacing-4) var(--spacing-8);
+  /* Lijnt de tekst uit met het kopje, ondanks de padding */
+  margin-inline-start: calc(var(--spacing-8) * -1);
+  border-radius: var(--radius-8);
+  font: var(--functioneel-footer-font);
+  color: var(--tekst-footer-link);
+  text-decoration: none;
+}
+
+.footer__link:hover,
+.footer__link:active {
+  text-decoration: underline;
+  text-decoration-thickness: 0.13em;
+  text-underline-offset: 0.4em;
+}
+
+.footer__logo:focus-visible,
+.footer__link:focus-visible {
+  outline: var(--border-2) solid var(--rand-focus);
+  outline-offset: var(--border-2);
+}
+
+.footer__copyright {
+  margin: 0;
+  padding-block: var(--spacing-24);
+  text-align: center;
+  font: var(--body-small-font);
+  color: var(--tekst-secundair);
+}
