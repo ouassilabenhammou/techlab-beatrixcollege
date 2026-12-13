@@ -128,6 +128,12 @@ body {
   height: var(--spacing-32);
 }
 
+.footer__slogan {
+  margin: var(--spacing-16) 0 0;
+  font: var(--body-default-font);
+  color: var(--tekst-primair);
+}
+
 .footer__kop {
   margin: 0 0 var(--spacing-16);
   font: var(--heading-6-font);
