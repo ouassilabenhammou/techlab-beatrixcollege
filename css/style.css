@@ -272,6 +272,29 @@ body {
   outline-offset: var(--border-2);
 }
 
+/* Ruimte-detailpagina: zelfde horizontale marge als de header en footer */
+.ruimte-detail-container {
+  padding-inline: var(--grid-marge);
+  margin-block: var(--spacing-48) var(--spacing-96);
+}
+
+.ruimte-detail__titel {
+  margin: 0;
+  font: var(--heading-1-font);
+  color: var(--tekst-primair);
+}
+
+/* ThingLink 360°-foto: volle breedte, verhouding van de foto (5376 x 2688 = 2:1) */
+.ruimte-detail__360 {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  margin-block-start: var(--spacing-48);
+  border: var(--border-0);
+  border-radius: var(--radius-16);
+}
+
 /* Footer: zelfde breedte, marges en radius als de header */
 .footer-container {
   padding-inline: var(--grid-marge);
