@@ -272,6 +272,28 @@ body {
   outline-offset: var(--border-2);
 }
 
+/* Ruimte-detailpagina: zelfde marges en tussenruimte als de hero op de homepage */
+.ruimte-detail-container {
+  padding-inline: var(--grid-marge);
+  margin-block-start: var(--spacing-24);
+}
+
+.ruimte-detail__titel {
+  margin: 0;
+  font: var(--heading-1-font);
+  color: var(--tekst-primair);
+}
+
+/* ThingLink 360°-foto: zelfde breedte, beeldverhouding en radius als de hero */
+.ruimte-detail__360 {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: var(--border-0);
+  border-radius: var(--radius-16);
+}
+
 /* Footer: zelfde breedte, marges en radius als de header */
 .footer-container {
   padding-inline: var(--grid-marge);
