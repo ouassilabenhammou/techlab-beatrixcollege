@@ -39,6 +39,8 @@
   --achtergrond-header: var(--groen-base);
   --achtergrond-footer: var(--neutraal-footer);
   --achtergrond-navigatie-actief: rgb(15 47 77 / 0.28);
+  --overlay-hero-start: rgb(0 0 0 / 0.5);
+  --overlay-hero-eind: rgb(0 0 0 / 0);
 
   /* Kleuren - functioneel: knop (wit) */
   --knop-default: var(--neutraal-base);

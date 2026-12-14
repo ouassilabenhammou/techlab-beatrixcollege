@@ -98,4 +98,5 @@ Onderstreping: text-decoration: underline; text-decoration-thickness: 0.13em; te
 | Onderdeel | Token       |
 | --------- | ----------- |
 | Hero      | --radius-16 |
+| Hero-overlay | linear-gradient(to right, var(--overlay-hero-start), var(--overlay-hero-eind)) |
 | Galerij   | --radius-16 |
