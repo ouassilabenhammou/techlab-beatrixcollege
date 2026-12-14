@@ -203,7 +203,7 @@ body {
 /* Ruimtes-overzicht: zelfde horizontale marge als de header en footer */
 .ruimtes-container {
   padding-inline: var(--grid-marge);
-  margin-block-start: var(--spacing-48);
+  margin-block: var(--spacing-48) var(--spacing-96);
 }
 
 .ruimtes__titel {
