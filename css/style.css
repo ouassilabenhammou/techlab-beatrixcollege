@@ -200,6 +200,78 @@ body {
   }
 }
 
+/* Ruimtes-overzicht: zelfde horizontale marge als de header en footer */
+.ruimtes-container {
+  padding-inline: var(--grid-marge);
+  margin-block: var(--spacing-48) var(--spacing-96);
+}
+
+.ruimtes__titel {
+  margin: 0;
+  font: var(--heading-1-font);
+  color: var(--tekst-primair);
+}
+
+.ruimtes__intro {
+  max-width: 75ch;
+  margin: var(--spacing-16) 0 0;
+  font: var(--body-large-font);
+  color: var(--tekst-secundair);
+}
+
+/* 12-koloms grid: elke ruimte beslaat 4 kolommen, met gelijke gutters ertussen */
+.ruimtes__lijst {
+  display: grid;
+  grid-template-columns: repeat(var(--grid-kolommen), 1fr);
+  gap: var(--grid-gutter);
+  margin: var(--spacing-48) 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ruimte {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-16);
+}
+
+.ruimte__afbeelding {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: var(--radius-16);
+}
+
+.ruimte__link {
+  padding: var(--spacing-4) var(--spacing-8);
+  /* Lijnt de tekst uit met de afbeelding, ondanks de padding */
+  margin-inline-start: calc(var(--spacing-8) * -1);
+  border-radius: var(--radius-8);
+  font: var(--heading-5-font);
+  color: var(--tekst-primair);
+  text-decoration: none;
+}
+
+.ruimte__link:hover,
+.ruimte__link:active {
+  text-decoration: underline;
+  text-decoration-thickness: 0.13em;
+  text-underline-offset: 0.4em;
+}
+
+.ruimte__link:active {
+  opacity: 0.7;
+}
+
+.ruimte__link:focus-visible {
+  outline: var(--border-2) solid var(--rand-focus);
+  outline-offset: var(--border-2);
+}
+
 /* Footer: zelfde breedte, marges en radius als de header */
 .footer-container {
   padding-inline: var(--grid-marge);
