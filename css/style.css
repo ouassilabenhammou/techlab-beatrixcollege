@@ -99,10 +99,111 @@ body {
   outline-offset: var(--border-2);
 }
 
+/* Knop (CTA) */
+.knop {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-8);
+  padding: var(--spacing-16) var(--spacing-24);
+  border-radius: var(--radius-8);
+  font: var(--functioneel-knop-font);
+  text-decoration: none;
+}
+
+.knop--oranje {
+  color: var(--tekst-op-oranje);
+  background-color: var(--knop-oranje-default);
+}
+
+.knop--oranje:hover {
+  background-color: var(--knop-oranje-hover);
+}
+
+.knop--oranje:active {
+  background-color: var(--knop-oranje-pressed);
+}
+
+.knop:focus-visible {
+  outline: var(--border-2) solid var(--rand-focus);
+  outline-offset: var(--border-2);
+}
+
+/* Hero: zelfde horizontale marge en radius als de header en footer */
+.hero-container {
+  padding-inline: var(--grid-marge);
+  margin-block-start: var(--spacing-24);
+}
+
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(var(--grid-kolommen), 1fr);
+  gap: var(--grid-gutter);
+  align-items: center;
+  aspect-ratio: 16 / 9;
+  padding: var(--spacing-64);
+  border-radius: var(--radius-16);
+  overflow: hidden;
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Overlay: van links zwart 50% naar rechts zwart 0%, zodat de tekst leesbaar blijft */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+    to right,
+    var(--overlay-hero-start),
+    var(--overlay-hero-eind)
+  );
+}
+
+/* Inhoud boven de video en de overlay */
+.hero__inhoud {
+  position: relative;
+  z-index: 1;
+  grid-column: 1 / span 6;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--spacing-24);
+}
+
+.hero__titel {
+  margin: 0;
+  font: var(--heading-1-font);
+  color: var(--tekst-op-donker);
+}
+
+.hero__tekst {
+  margin: 0;
+  font: var(--body-large-font);
+  color: var(--tekst-op-donker);
+}
+
+/* Tablet 768-1279px */
+@media (max-width: 1279px) {
+  .hero {
+    padding: var(--spacing-48);
+  }
+
+  .hero__inhoud {
+    grid-column: 1 / span 8;
+  }
+}
+
 /* Footer: zelfde breedte, marges en radius als de header */
 .footer-container {
   padding-inline: var(--grid-marge);
-  margin-block-start: var(--spacing-96);
+  margin-block-start: var(--spacing-24);
 }
 
 /* 5 kolommen; de vijfde blijft voorlopig leeg */

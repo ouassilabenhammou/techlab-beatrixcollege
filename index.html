@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="nl">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,21 +10,32 @@
   </head>
   <body>
     <div data-component="header"></div>
-    <section>
-      <div>
-        <video>
-          <source src="./assets/videos/hero-video.mp4" type="video/mp4" />
-        </video>
-        <div>
-          <h1>Welkom bij TechLAB</h1>
-          <p>
-            Kijk rond, klik op wat je nieuwsgierig maakt en ontdek wat je zelf
-            kunt maken.
-          </p>
+    <main>
+      <section class="hero-container" aria-labelledby="hero-titel">
+        <div class="hero">
+          <video
+            class="hero__video"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-hidden="true"
+          >
+            <source src="/assets/videos/hero-video.mp4" type="video/mp4" />
+          </video>
+          <div class="hero__inhoud">
+            <h1 class="hero__titel" id="hero-titel">Welkom bij het TechLAB</h1>
+            <p class="hero__tekst">
+              Kijk rond, klik op wat je nieuwsgierig maakt en ontdek wat je zelf
+              kunt maken.
+            </p>
+            <a class="knop knop--oranje" href="/ruimtes/index.html"
+              >Ontdek de ruimtes</a
+            >
+          </div>
         </div>
-        <button><a href="ruimtes.html">Ontdek de ruimtes</a></button>
-      </div>
-    </section>
+      </section>
+    </main>
     <div data-component="footer"></div>
   </body>
 </html>
